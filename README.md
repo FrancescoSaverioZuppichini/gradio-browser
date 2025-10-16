@@ -9,8 +9,11 @@ pinned: false
 
 # `gradio_browser`
 <a href="https://pypi.org/project/gradio_browser/" target="_blank"><img alt="PyPI - Version" src="https://img.shields.io/pypi/v/gradio_browser"></a>  
+<a href="https://huggingface.co/spaces/zuppif/gradio_browser" target="_blank"><img alt="Demo" src="https://pypi-camo.freetls.fastly.net/b884ac3cc4e2e97796fb26aad1ea0643663a1bc3/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f25463025394625413425393725323044656d6f2d2532333039374546463f7374796c653d666c6174266c6f676f436f6c6f723d626c61636b"></a>  
 
-Gradio Component
+[demo](https://huggingface.co/spaces/zuppif/gradio_browser) here!
+![alt](media/demo.png)
+
 ## Installation
 
 ```bash
